@@ -1,13 +1,15 @@
-# 📊 Sales Performance Dashboard (Power BI)
+#  Sales Performance Dashboard (Power BI)
 
-## 📌 Overview
+##  Overview
 The **Sales Performance Dashboard** is an interactive Power BI report designed to provide clear, actionable insights into retail sales data. Featuring a modern dark-themed interface, this dashboard enables stakeholders to track daily sales trends, evaluate product and customer performance, monitor regional distribution, and view future sales forecasts at a glance.
 
 ---
 
-## ✨ Key Features & Visuals
+##  Key Features & Visuals
 
 This single-page executive dashboard is organized into the following core sections:
+<img width="1312" height="735" alt="Screenshot 2026-12-23 215720" src="https://github.com/user-attachments/assets/9f4d9084-b2b2-4b6d-be58-fc143f25bcb3" />
+
 
 ### 1. Interactive Slicers (Filters)
 Located on the right panel for quick, dynamic filtering across all charts:
@@ -23,7 +25,7 @@ Located on the right panel for quick, dynamic filtering across all charts:
 
 ---
 
-## 🗂️ Data Model
+##  Data Model
 * **Primary Table:** `Orders`
 * **Key Fields Used:**
   * Order Date (Hierarchy: Year, Quarter, Month, Day)
@@ -35,7 +37,7 @@ Located on the right panel for quick, dynamic filtering across all charts:
 
 ---
 
-## 🚀 How to Use This Dashboard
+##  How to Use This Dashboard
 
 1. **Open the File:** Download and open the `.pbix` file using **Power BI Desktop** (free download from the Microsoft Store or Power BI website).
 2. **Interact with Filters:** Click on any **Category** or **Region** tile on the right side to dynamically update all visuals on the page. Hold `Ctrl` + click to select multiple tiles.
@@ -45,14 +47,14 @@ Located on the right panel for quick, dynamic filtering across all charts:
 
 ---
 
-## 🛠️ Tools & Technologies
+##  Tools & Technologies
 * **Microsoft Power BI Desktop** (Data Modeling, DAX, Forecasting, Interactive Visualizations)
 
 ---
 
-## 👤 Author
-* **Name:** [Your Name]
-* **LinkedIn:** [Your LinkedIn Profile Link]
-* **Email:** [Your Email Address]
+##  Author
+* **Name:** Shuvojit Biswas
+* **LinkedIn:** https://www.linkedin.com/in/shuvojitbiswas2001
+
 
 *Feel free to reach out if you have any questions or feedback regarding this dashboard!*
