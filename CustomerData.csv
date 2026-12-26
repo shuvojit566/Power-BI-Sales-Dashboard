@@ -1,0 +1,481 @@
+CustomerID,CustomerName,Segment,Region,State,City
+C0001,Naina Iyer,Consumer,North,Delhi,New Delhi
+C0002,Suman Banerjee,Consumer,East,Jharkhand,Ranchi
+C0003,Amrita Das,Consumer,North,Delhi,New Delhi
+C0004,Kabir Kulkarni,Consumer,North,Delhi,New Delhi
+C0005,Yash Gupta,Home Office,North,Delhi,New Delhi
+C0006,Rani Mondal,Home Office,North,Uttar Pradesh,Lucknow
+C0007,Ishaan Sharma,Consumer,East,Jharkhand,Ranchi
+C0008,Naina Mondal,Corporate,East,West Bengal,Kolkata
+C0009,Leena Roy,Home Office,South,Tamil Nadu,Chennai
+C0010,Ayan Malhotra,Consumer,South,Kerala,Kochi
+C0011,Aditi Saha,Consumer,South,Telangana,Hyderabad
+C0012,Karan Sinha,Consumer,West,Gujarat,Ahmedabad
+C0013,Aisha Sen,Consumer,North,Rajasthan,Jaipur
+C0014,Ayan Verma,Corporate,East,Bihar,Patna
+C0015,Aditya Agarwal,Consumer,West,Maharashtra,Mumbai
+C0016,Dev Mondal,Consumer,North,Punjab,Ludhiana
+C0017,Karan Naidu,Consumer,South,Telangana,Hyderabad
+C0018,Akash Kumar,Consumer,East,Odisha,Bhubaneswar
+C0019,Suraj Naidu,Consumer,West,Gujarat,Surat
+C0020,Diya Mishra,Consumer,North,Rajasthan,Jaipur
+C0021,Kabir Agarwal,Home Office,South,Karnataka,Bengaluru
+C0022,Diya Sinha,Consumer,North,Uttar Pradesh,Lucknow
+C0023,Maya Chatterjee,Consumer,East,Jharkhand,Ranchi
+C0024,Rani Rao,Corporate,East,West Bengal,Kolkata
+C0025,Rani Shah,Consumer,East,Odisha,Bhubaneswar
+C0026,Shreya Khan,Consumer,South,Karnataka,Bengaluru
+C0027,Akash Pal,Home Office,East,Odisha,Bhubaneswar
+C0028,Neha Reddy,Corporate,West,Gujarat,Ahmedabad
+C0029,Abir Pal,Home Office,East,West Bengal,Kolkata
+C0030,Kavya Kumar,Consumer,South,Tamil Nadu,Chennai
+C0031,Kunal Malhotra,Home Office,West,Maharashtra,Pune
+C0032,Sanjay Chatterjee,Consumer,South,Karnataka,Bengaluru
+C0033,Kunal Nair,Consumer,East,Jharkhand,Ranchi
+C0034,Nikhil Sharma,Corporate,South,Karnataka,Bengaluru
+C0035,Neha Menon,Home Office,East,Odisha,Bhubaneswar
+C0036,Naina Chatterjee,Consumer,South,Kerala,Kochi
+C0037,Diya Bose,Home Office,East,West Bengal,Kolkata
+C0038,Sagar Nair,Consumer,West,Maharashtra,Mumbai
+C0039,Kabir Patil,Consumer,East,Jharkhand,Ranchi
+C0040,Rohan Reddy,Consumer,West,Maharashtra,Mumbai
+C0041,Madhav Das,Corporate,South,Tamil Nadu,Chennai
+C0042,Tanmay Kulkarni,Consumer,South,Karnataka,Bengaluru
+C0043,Rahul Reddy,Consumer,South,Karnataka,Bengaluru
+C0044,Aditi Khan,Home Office,South,Kerala,Kochi
+C0045,Esha Joshi,Consumer,North,Rajasthan,Jaipur
+C0046,Sneha Agarwal,Corporate,North,Punjab,Ludhiana
+C0047,Priya Dutta,Home Office,East,West Bengal,Kolkata
+C0048,Maya Mondal,Consumer,West,Maharashtra,Mumbai
+C0049,Sneha Mondal,Consumer,South,Telangana,Hyderabad
+C0050,Tanmay Gupta,Home Office,West,Maharashtra,Mumbai
+C0051,Zoya Nair,Home Office,North,Uttar Pradesh,Lucknow
+C0052,Ishaan Gupta,Consumer,East,West Bengal,Kolkata
+C0053,Riya Menon,Home Office,West,Maharashtra,Mumbai
+C0054,Vani Ghosh,Corporate,North,Rajasthan,Jaipur
+C0055,Ayan Pal,Corporate,South,Tamil Nadu,Chennai
+C0056,Kunal Mehta,Consumer,South,Kerala,Kochi
+C0057,Yash Patel,Consumer,South,Telangana,Hyderabad
+C0058,Diya Chatterjee,Consumer,West,Gujarat,Surat
+C0059,Suraj Iyer,Corporate,East,Jharkhand,Ranchi
+C0060,Rakesh Shah,Home Office,West,Gujarat,Surat
+C0061,Dev Rao,Corporate,East,West Bengal,Kolkata
+C0062,Aditya Kumar,Consumer,East,West Bengal,Kolkata
+C0063,Tanvi Sen,Consumer,West,Gujarat,Ahmedabad
+C0064,Priya Shah,Consumer,South,Kerala,Kochi
+C0065,Esha Shah,Corporate,South,Telangana,Hyderabad
+C0066,Mira Iyer,Consumer,South,Telangana,Hyderabad
+C0067,Sneha Dutta,Corporate,North,Uttar Pradesh,Lucknow
+C0068,Sneha Pal,Corporate,South,Telangana,Hyderabad
+C0069,Ayan Dutta,Consumer,North,Delhi,New Delhi
+C0070,Pranav Rao,Consumer,West,Maharashtra,Pune
+C0071,Aarav Sinha,Consumer,South,Karnataka,Bengaluru
+C0072,Vani Dutta,Consumer,North,Delhi,New Delhi
+C0073,Naina Bhat,Consumer,East,West Bengal,Kolkata
+C0074,Aditi Shah,Consumer,West,Gujarat,Ahmedabad
+C0075,Naina Menon,Home Office,West,Maharashtra,Pune
+C0076,Arjun Saha,Consumer,South,Tamil Nadu,Chennai
+C0077,Riya Khan,Corporate,East,West Bengal,Kolkata
+C0078,Arjun Agarwal,Consumer,East,West Bengal,Kolkata
+C0079,Nandini Sen,Corporate,North,Delhi,New Delhi
+C0080,Manav Pal,Consumer,West,Maharashtra,Pune
+C0081,Priya Chatterjee,Consumer,South,Telangana,Hyderabad
+C0082,Tanmay Sinha,Consumer,West,Maharashtra,Mumbai
+C0083,Madhav Gupta,Consumer,West,Maharashtra,Pune
+C0084,Rakesh Reddy,Consumer,West,Maharashtra,Pune
+C0085,Akash Dutta,Corporate,North,Uttar Pradesh,Lucknow
+C0086,Aisha Patel,Home Office,North,Rajasthan,Jaipur
+C0087,Suman Rao,Consumer,South,Karnataka,Bengaluru
+C0088,Shreya Das,Home Office,South,Karnataka,Bengaluru
+C0089,Rani Patil,Consumer,North,Uttar Pradesh,Lucknow
+C0090,Amrita Saha,Corporate,West,Maharashtra,Mumbai
+C0091,Pooja Mishra,Consumer,North,Rajasthan,Jaipur
+C0092,Vani Rao,Consumer,West,Gujarat,Ahmedabad
+C0093,Isha Patil,Home Office,East,West Bengal,Kolkata
+C0094,Madhav Joshi,Consumer,South,Kerala,Kochi
+C0095,Shreya Malhotra,Consumer,North,Delhi,New Delhi
+C0096,Dev Verma,Consumer,East,West Bengal,Kolkata
+C0097,Anika Patil,Consumer,West,Gujarat,Ahmedabad
+C0098,Rahul Kulkarni,Corporate,West,Maharashtra,Mumbai
+C0099,Pranav Sharma,Corporate,South,Kerala,Kochi
+C0100,Suraj Ghosh,Consumer,South,Tamil Nadu,Chennai
+C0101,Kabir Patel,Consumer,West,Maharashtra,Pune
+C0102,Sagar Sinha,Corporate,West,Maharashtra,Mumbai
+C0103,Rakesh Nath,Home Office,West,Gujarat,Surat
+C0104,Aditi Mondal,Corporate,East,West Bengal,Kolkata
+C0105,Akash Gupta,Corporate,East,Bihar,Patna
+C0106,Diya Nath,Consumer,West,Maharashtra,Mumbai
+C0107,Arjun Dutta,Consumer,South,Karnataka,Bengaluru
+C0108,Sanjay Nair,Consumer,South,Tamil Nadu,Chennai
+C0109,Sanjay Reddy,Corporate,West,Maharashtra,Pune
+C0110,Pooja Patil,Corporate,North,Punjab,Ludhiana
+C0111,Aarav Shah,Corporate,West,Gujarat,Ahmedabad
+C0112,Nandini Joshi,Corporate,West,Maharashtra,Mumbai
+C0113,Dev Ghosh,Home Office,South,Karnataka,Bengaluru
+C0114,Neha Patel,Corporate,North,Punjab,Ludhiana
+C0115,Riya Mishra,Corporate,South,Tamil Nadu,Chennai
+C0116,Uday Sen,Home Office,East,West Bengal,Kolkata
+C0117,Suraj Mondal,Consumer,North,Delhi,New Delhi
+C0118,Arjun Sinha,Home Office,South,Karnataka,Bengaluru
+C0119,Akash Sinha,Consumer,East,Odisha,Bhubaneswar
+C0120,Naina Nath,Consumer,West,Maharashtra,Pune
+C0121,Shreya Gupta,Corporate,East,West Bengal,Kolkata
+C0122,Abir Mehta,Corporate,North,Delhi,New Delhi
+C0123,Om Sinha,Corporate,South,Telangana,Hyderabad
+C0124,Uday Naidu,Home Office,East,Odisha,Bhubaneswar
+C0125,Rani Singh,Consumer,North,Punjab,Ludhiana
+C0126,Uday Chatterjee,Home Office,South,Tamil Nadu,Chennai
+C0127,Ananya Pal,Home Office,North,Uttar Pradesh,Lucknow
+C0128,Sanjay Mehta,Consumer,West,Maharashtra,Pune
+C0129,Yash Kulkarni,Home Office,North,Rajasthan,Jaipur
+C0130,Rohan Pal,Corporate,North,Rajasthan,Jaipur
+C0131,Pooja Bose,Consumer,North,Delhi,New Delhi
+C0132,Arjun Reddy,Home Office,East,Odisha,Bhubaneswar
+C0133,Shreya Saha,Corporate,South,Kerala,Kochi
+C0134,Isha Rao,Corporate,West,Maharashtra,Pune
+C0135,Mira Rao,Consumer,South,Telangana,Hyderabad
+C0136,Nandini Saha,Consumer,North,Rajasthan,Jaipur
+C0137,Abir Nath,Consumer,South,Telangana,Hyderabad
+C0138,Ayan Naidu,Home Office,East,Odisha,Bhubaneswar
+C0139,Karan Reddy,Corporate,West,Maharashtra,Pune
+C0140,Rohan Kumar,Consumer,West,Maharashtra,Mumbai
+C0141,Pranav Singh,Consumer,East,Odisha,Bhubaneswar
+C0142,Om Nath,Consumer,South,Karnataka,Bengaluru
+C0143,Aditya Sharma,Consumer,East,Bihar,Patna
+C0144,Rahul Shah,Consumer,West,Maharashtra,Mumbai
+C0145,Zoya Shah,Consumer,West,Gujarat,Surat
+C0146,Suman Kulkarni,Consumer,West,Maharashtra,Pune
+C0147,Akash Rao,Consumer,West,Maharashtra,Pune
+C0148,Isha Saha,Consumer,South,Telangana,Hyderabad
+C0149,Aarav Saha,Consumer,South,Kerala,Kochi
+C0150,Aditi Bose,Consumer,West,Maharashtra,Mumbai
+C0151,Ayan Bhat,Consumer,South,Karnataka,Bengaluru
+C0152,Karan Mishra,Consumer,North,Delhi,New Delhi
+C0153,Zoya Saha,Corporate,East,West Bengal,Kolkata
+C0154,Anika Banerjee,Corporate,East,Bihar,Patna
+C0155,Nandini Nair,Consumer,South,Telangana,Hyderabad
+C0156,Rahul Menon,Corporate,South,Karnataka,Bengaluru
+C0157,Rahul Pal,Corporate,North,Rajasthan,Jaipur
+C0158,Priya Rao,Corporate,South,Telangana,Hyderabad
+C0159,Zoya Singh,Corporate,South,Kerala,Kochi
+C0160,Isha Verma,Home Office,East,Odisha,Bhubaneswar
+C0161,Neha Singh,Consumer,South,Tamil Nadu,Chennai
+C0162,Kavya Sinha,Consumer,West,Maharashtra,Mumbai
+C0163,Diya Sharma,Consumer,West,Maharashtra,Mumbai
+C0164,Rohan Das,Home Office,East,Bihar,Patna
+C0165,Tanmay Bhat,Consumer,West,Maharashtra,Mumbai
+C0166,Sagar Ghosh,Home Office,North,Delhi,New Delhi
+C0167,Kavya Singh,Consumer,South,Karnataka,Bengaluru
+C0168,Akash Patil,Consumer,East,Jharkhand,Ranchi
+C0169,Pooja Kumar,Consumer,East,West Bengal,Kolkata
+C0170,Neha Kapoor,Corporate,North,Uttar Pradesh,Lucknow
+C0171,Anika Kulkarni,Corporate,East,West Bengal,Kolkata
+C0172,Maya Iyer,Corporate,West,Maharashtra,Pune
+C0173,Naina Shah,Corporate,West,Gujarat,Surat
+C0174,Sneha Sharma,Home Office,West,Maharashtra,Mumbai
+C0175,Rani Reddy,Consumer,South,Tamil Nadu,Chennai
+C0176,Madhav Malhotra,Consumer,West,Maharashtra,Mumbai
+C0177,Pooja Sharma,Consumer,North,Uttar Pradesh,Lucknow
+C0178,Anika Das,Consumer,West,Gujarat,Ahmedabad
+C0179,Suman Jain,Consumer,East,Bihar,Patna
+C0180,Rohan Dutta,Corporate,East,Jharkhand,Ranchi
+C0181,Kunal Kulkarni,Corporate,East,West Bengal,Kolkata
+C0182,Tanvi Dutta,Corporate,West,Gujarat,Ahmedabad
+C0183,Isha Nair,Corporate,South,Tamil Nadu,Chennai
+C0184,Manav Jain,Consumer,East,Odisha,Bhubaneswar
+C0185,Riya Chatterjee,Home Office,West,Gujarat,Ahmedabad
+C0186,Rahul Dutta,Corporate,South,Tamil Nadu,Chennai
+C0187,Aarav Jain,Consumer,East,West Bengal,Kolkata
+C0188,Yash Reddy,Consumer,North,Punjab,Ludhiana
+C0189,Sagar Kumar,Home Office,South,Telangana,Hyderabad
+C0190,Tanmay Saha,Corporate,South,Tamil Nadu,Chennai
+C0191,Suman Patil,Corporate,West,Maharashtra,Pune
+C0192,Ananya Roy,Consumer,North,Delhi,New Delhi
+C0193,Abir Das,Home Office,North,Punjab,Ludhiana
+C0194,Kunal Jain,Consumer,West,Maharashtra,Mumbai
+C0195,Shreya Dutta,Corporate,North,Delhi,New Delhi
+C0196,Kavya Kapoor,Corporate,North,Punjab,Ludhiana
+C0197,Kunal Agarwal,Consumer,East,Bihar,Patna
+C0198,Naina Verma,Consumer,East,West Bengal,Kolkata
+C0199,Pranav Jain,Home Office,South,Telangana,Hyderabad
+C0200,Dev Joshi,Home Office,East,Odisha,Bhubaneswar
+C0201,Anika Roy,Corporate,East,Bihar,Patna
+C0202,Ishaan Mehta,Home Office,East,Jharkhand,Ranchi
+C0203,Mira Banerjee,Home Office,West,Maharashtra,Pune
+C0204,Yash Kumar,Home Office,North,Delhi,New Delhi
+C0205,Rahul Sinha,Corporate,West,Maharashtra,Mumbai
+C0206,Akash Das,Home Office,South,Tamil Nadu,Chennai
+C0207,Sneha Das,Consumer,East,Jharkhand,Ranchi
+C0208,Rohan Menon,Consumer,South,Karnataka,Bengaluru
+C0209,Aisha Gupta,Home Office,West,Maharashtra,Mumbai
+C0210,Kavya Saha,Corporate,North,Uttar Pradesh,Lucknow
+C0211,Suraj Banerjee,Home Office,South,Telangana,Hyderabad
+C0212,Tanmay Bose,Consumer,South,Tamil Nadu,Chennai
+C0213,Tanvi Pal,Consumer,North,Delhi,New Delhi
+C0214,Arjun Nair,Home Office,North,Delhi,New Delhi
+C0215,Rahul Patel,Corporate,West,Gujarat,Ahmedabad
+C0216,Pooja Singh,Consumer,East,West Bengal,Kolkata
+C0217,Sneha Malhotra,Consumer,East,West Bengal,Kolkata
+C0218,Mira Roy,Consumer,West,Maharashtra,Pune
+C0219,Karan Ghosh,Consumer,South,Tamil Nadu,Chennai
+C0220,Amrita Kulkarni,Consumer,North,Rajasthan,Jaipur
+C0221,Manav Ghosh,Consumer,North,Rajasthan,Jaipur
+C0222,Neha Shah,Home Office,East,West Bengal,Kolkata
+C0223,Uday Menon,Corporate,South,Kerala,Kochi
+C0224,Ayan Kapoor,Home Office,South,Karnataka,Bengaluru
+C0225,Abir Bhat,Consumer,South,Karnataka,Bengaluru
+C0226,Manav Sharma,Consumer,North,Delhi,New Delhi
+C0227,Ayan Patil,Consumer,South,Karnataka,Bengaluru
+C0228,Nikhil Patil,Corporate,South,Telangana,Hyderabad
+C0229,Ananya Banerjee,Home Office,North,Uttar Pradesh,Lucknow
+C0230,Rakesh Sen,Consumer,South,Tamil Nadu,Chennai
+C0231,Sneha Sinha,Home Office,West,Maharashtra,Mumbai
+C0232,Neha Khan,Home Office,North,Delhi,New Delhi
+C0233,Ishaan Naidu,Consumer,South,Tamil Nadu,Chennai
+C0234,Diya Saha,Home Office,East,Bihar,Patna
+C0235,Nandini Patil,Corporate,North,Delhi,New Delhi
+C0236,Mira Joshi,Consumer,West,Maharashtra,Mumbai
+C0237,Leena Sharma,Corporate,West,Gujarat,Ahmedabad
+C0238,Aditi Nath,Home Office,East,West Bengal,Kolkata
+C0239,Aditi Rao,Consumer,South,Kerala,Kochi
+C0240,Ayan Iyer,Home Office,East,Odisha,Bhubaneswar
+C0241,Rahul Das,Consumer,South,Karnataka,Bengaluru
+C0242,Aisha Sinha,Corporate,East,Bihar,Patna
+C0243,Anika Nath,Home Office,South,Karnataka,Bengaluru
+C0244,Kunal Reddy,Corporate,North,Delhi,New Delhi
+C0245,Karan Agarwal,Consumer,South,Tamil Nadu,Chennai
+C0246,Tanvi Reddy,Consumer,South,Karnataka,Bengaluru
+C0247,Diya Nair,Home Office,South,Karnataka,Bengaluru
+C0248,Rakesh Jain,Corporate,East,West Bengal,Kolkata
+C0249,Manav Dutta,Consumer,West,Maharashtra,Mumbai
+C0250,Nandini Naidu,Home Office,North,Delhi,New Delhi
+C0251,Abir Rao,Home Office,South,Karnataka,Bengaluru
+C0252,Tanmay Nair,Home Office,North,Punjab,Ludhiana
+C0253,Dev Sen,Consumer,West,Gujarat,Surat
+C0254,Suraj Saha,Home Office,West,Maharashtra,Mumbai
+C0255,Abir Banerjee,Consumer,East,Odisha,Bhubaneswar
+C0256,Aditya Pal,Home Office,West,Gujarat,Ahmedabad
+C0257,Kabir Mishra,Corporate,East,Odisha,Bhubaneswar
+C0258,Om Bhat,Consumer,South,Karnataka,Bengaluru
+C0259,Madhav Pal,Home Office,South,Karnataka,Bengaluru
+C0260,Dev Patel,Corporate,East,West Bengal,Kolkata
+C0261,Pooja Nath,Consumer,East,Jharkhand,Ranchi
+C0262,Ananya Kumar,Corporate,East,Odisha,Bhubaneswar
+C0263,Esha Nath,Corporate,South,Kerala,Kochi
+C0264,Zoya Pal,Home Office,South,Karnataka,Bengaluru
+C0265,Sneha Patil,Consumer,West,Maharashtra,Pune
+C0266,Leena Reddy,Consumer,North,Rajasthan,Jaipur
+C0267,Suraj Khan,Consumer,West,Gujarat,Surat
+C0268,Isha Kulkarni,Consumer,South,Karnataka,Bengaluru
+C0269,Diya Patel,Consumer,East,Jharkhand,Ranchi
+C0270,Riya Rao,Corporate,East,Jharkhand,Ranchi
+C0271,Ayan Jain,Corporate,South,Tamil Nadu,Chennai
+C0272,Naina Roy,Home Office,East,Jharkhand,Ranchi
+C0273,Rahul Ghosh,Corporate,North,Rajasthan,Jaipur
+C0274,Priya Patil,Consumer,East,Odisha,Bhubaneswar
+C0275,Rahul Nair,Home Office,West,Gujarat,Ahmedabad
+C0276,Tanmay Dutta,Corporate,East,Bihar,Patna
+C0277,Sneha Ghosh,Consumer,North,Rajasthan,Jaipur
+C0278,Isha Menon,Consumer,South,Karnataka,Bengaluru
+C0279,Aarav Pal,Home Office,North,Punjab,Ludhiana
+C0280,Naina Sinha,Home Office,West,Maharashtra,Pune
+C0281,Aditya Sen,Consumer,East,West Bengal,Kolkata
+C0282,Maya Singh,Consumer,East,Odisha,Bhubaneswar
+C0283,Aisha Khan,Home Office,West,Maharashtra,Pune
+C0284,Tanvi Roy,Consumer,North,Punjab,Ludhiana
+C0285,Manav Mehta,Home Office,West,Maharashtra,Mumbai
+C0286,Kunal Sen,Corporate,South,Karnataka,Bengaluru
+C0287,Kabir Kumar,Consumer,West,Maharashtra,Pune
+C0288,Om Sharma,Corporate,North,Punjab,Ludhiana
+C0289,Akash Jain,Consumer,West,Maharashtra,Mumbai
+C0290,Kavya Sen,Consumer,East,Bihar,Patna
+C0291,Aisha Patil,Consumer,North,Uttar Pradesh,Lucknow
+C0292,Yash Iyer,Consumer,South,Karnataka,Bengaluru
+C0293,Karan Kumar,Consumer,West,Gujarat,Ahmedabad
+C0294,Diya Das,Home Office,South,Karnataka,Bengaluru
+C0295,Aisha Agarwal,Consumer,West,Maharashtra,Mumbai
+C0296,Vani Gupta,Home Office,North,Rajasthan,Jaipur
+C0297,Naina Saha,Corporate,South,Kerala,Kochi
+C0298,Naina Reddy,Home Office,East,Jharkhand,Ranchi
+C0299,Sanjay Kulkarni,Corporate,East,West Bengal,Kolkata
+C0300,Abir Sharma,Corporate,West,Maharashtra,Mumbai
+C0301,Kavya Verma,Home Office,East,West Bengal,Kolkata
+C0302,Nikhil Ghosh,Corporate,West,Gujarat,Ahmedabad
+C0303,Om Rao,Consumer,North,Delhi,New Delhi
+C0304,Manav Verma,Home Office,East,Odisha,Bhubaneswar
+C0305,Anika Menon,Consumer,South,Karnataka,Bengaluru
+C0306,Aditya Bose,Consumer,East,Bihar,Patna
+C0307,Aisha Kapoor,Consumer,West,Maharashtra,Mumbai
+C0308,Aarav Agarwal,Home Office,South,Tamil Nadu,Chennai
+C0309,Leena Iyer,Consumer,North,Delhi,New Delhi
+C0310,Abir Sinha,Consumer,West,Gujarat,Surat
+C0311,Dev Saha,Corporate,West,Gujarat,Ahmedabad
+C0312,Aisha Mehta,Consumer,East,West Bengal,Kolkata
+C0313,Anika Bhat,Consumer,South,Karnataka,Bengaluru
+C0314,Nandini Roy,Corporate,East,Bihar,Patna
+C0315,Sagar Bhat,Consumer,South,Kerala,Kochi
+C0316,Diya Mondal,Home Office,West,Maharashtra,Pune
+C0317,Kavya Das,Corporate,East,Jharkhand,Ranchi
+C0318,Suman Menon,Consumer,North,Rajasthan,Jaipur
+C0319,Uday Mehta,Consumer,West,Gujarat,Ahmedabad
+C0320,Rohan Agarwal,Consumer,North,Uttar Pradesh,Lucknow
+C0321,Pranav Sinha,Consumer,West,Maharashtra,Mumbai
+C0322,Mira Naidu,Corporate,South,Karnataka,Bengaluru
+C0323,Aisha Iyer,Consumer,West,Gujarat,Ahmedabad
+C0324,Leena Rao,Corporate,North,Delhi,New Delhi
+C0325,Sneha Bose,Consumer,West,Maharashtra,Mumbai
+C0326,Nandini Shah,Consumer,South,Tamil Nadu,Chennai
+C0327,Suman Joshi,Consumer,West,Maharashtra,Mumbai
+C0328,Kabir Mondal,Corporate,West,Maharashtra,Mumbai
+C0329,Suman Agarwal,Consumer,North,Uttar Pradesh,Lucknow
+C0330,Maya Kulkarni,Consumer,West,Gujarat,Surat
+C0331,Dev Kulkarni,Home Office,North,Uttar Pradesh,Lucknow
+C0332,Zoya Rao,Consumer,West,Gujarat,Surat
+C0333,Amrita Reddy,Home Office,West,Maharashtra,Mumbai
+C0334,Tanvi Sinha,Corporate,North,Uttar Pradesh,Lucknow
+C0335,Riya Verma,Home Office,South,Karnataka,Bengaluru
+C0336,Priya Bose,Home Office,North,Delhi,New Delhi
+C0337,Uday Mishra,Home Office,South,Telangana,Hyderabad
+C0338,Maya Agarwal,Corporate,East,West Bengal,Kolkata
+C0339,Sanjay Nath,Home Office,South,Tamil Nadu,Chennai
+C0340,Kabir Khan,Consumer,West,Gujarat,Surat
+C0341,Isha Jain,Consumer,West,Maharashtra,Mumbai
+C0342,Pooja Bhat,Corporate,South,Telangana,Hyderabad
+C0343,Maya Pal,Consumer,West,Gujarat,Surat
+C0344,Naina Joshi,Corporate,West,Maharashtra,Mumbai
+C0345,Leena Khan,Consumer,North,Uttar Pradesh,Lucknow
+C0346,Naina Kulkarni,Home Office,South,Telangana,Hyderabad
+C0347,Zoya Ghosh,Corporate,South,Tamil Nadu,Chennai
+C0348,Diya Roy,Corporate,South,Telangana,Hyderabad
+C0349,Shreya Mondal,Consumer,East,West Bengal,Kolkata
+C0350,Suraj Kapoor,Consumer,West,Gujarat,Ahmedabad
+C0351,Aditya Mishra,Consumer,East,West Bengal,Kolkata
+C0352,Akash Nath,Consumer,South,Tamil Nadu,Chennai
+C0353,Aisha Sharma,Corporate,East,West Bengal,Kolkata
+C0354,Rakesh Patil,Corporate,West,Maharashtra,Pune
+C0355,Amrita Menon,Consumer,East,West Bengal,Kolkata
+C0356,Esha Singh,Corporate,South,Telangana,Hyderabad
+C0357,Dev Nair,Consumer,West,Gujarat,Ahmedabad
+C0358,Neha Sharma,Consumer,East,Odisha,Bhubaneswar
+C0359,Suraj Menon,Corporate,North,Delhi,New Delhi
+C0360,Rakesh Pal,Consumer,West,Gujarat,Surat
+C0361,Kavya Nath,Corporate,West,Gujarat,Surat
+C0362,Rani Sinha,Home Office,West,Maharashtra,Mumbai
+C0363,Ishaan Nair,Home Office,East,West Bengal,Kolkata
+C0364,Om Saha,Consumer,East,Jharkhand,Ranchi
+C0365,Yash Nair,Home Office,South,Karnataka,Bengaluru
+C0366,Nikhil Joshi,Consumer,West,Gujarat,Ahmedabad
+C0367,Rohan Mishra,Corporate,West,Maharashtra,Pune
+C0368,Akash Kapoor,Consumer,West,Maharashtra,Mumbai
+C0369,Pooja Ghosh,Consumer,East,Bihar,Patna
+C0370,Sanjay Singh,Consumer,South,Karnataka,Bengaluru
+C0371,Aditi Mishra,Corporate,West,Maharashtra,Pune
+C0372,Ishaan Iyer,Home Office,West,Gujarat,Ahmedabad
+C0373,Sneha Saha,Consumer,East,Bihar,Patna
+C0374,Rohan Roy,Corporate,West,Gujarat,Surat
+C0375,Ananya Singh,Home Office,South,Tamil Nadu,Chennai
+C0376,Anika Khan,Corporate,South,Telangana,Hyderabad
+C0377,Kavya Bhat,Consumer,North,Delhi,New Delhi
+C0378,Kabir Pal,Corporate,North,Uttar Pradesh,Lucknow
+C0379,Leena Sinha,Consumer,North,Uttar Pradesh,Lucknow
+C0380,Rani Menon,Consumer,East,Odisha,Bhubaneswar
+C0381,Mira Jain,Consumer,North,Rajasthan,Jaipur
+C0382,Madhav Verma,Consumer,East,Odisha,Bhubaneswar
+C0383,Maya Sharma,Consumer,South,Telangana,Hyderabad
+C0384,Uday Singh,Home Office,West,Gujarat,Ahmedabad
+C0385,Arjun Rao,Consumer,South,Telangana,Hyderabad
+C0386,Pooja Pal,Home Office,East,West Bengal,Kolkata
+C0387,Sneha Sen,Corporate,South,Karnataka,Bengaluru
+C0388,Akash Khan,Consumer,South,Telangana,Hyderabad
+C0389,Abir Singh,Consumer,South,Telangana,Hyderabad
+C0390,Aditi Banerjee,Corporate,North,Delhi,New Delhi
+C0391,Zoya Khan,Home Office,South,Kerala,Kochi
+C0392,Aditi Sinha,Consumer,North,Punjab,Ludhiana
+C0393,Ananya Chatterjee,Consumer,West,Maharashtra,Mumbai
+C0394,Aarav Menon,Consumer,West,Maharashtra,Mumbai
+C0395,Nandini Pal,Consumer,North,Delhi,New Delhi
+C0396,Sanjay Dutta,Consumer,North,Uttar Pradesh,Lucknow
+C0397,Naina Gupta,Consumer,South,Karnataka,Bengaluru
+C0398,Tanvi Patil,Consumer,North,Rajasthan,Jaipur
+C0399,Pranav Reddy,Consumer,North,Rajasthan,Jaipur
+C0400,Ananya Rao,Home Office,East,Bihar,Patna
+C0401,Mira Patel,Corporate,North,Uttar Pradesh,Lucknow
+C0402,Diya Verma,Consumer,West,Maharashtra,Pune
+C0403,Pranav Pal,Consumer,West,Maharashtra,Mumbai
+C0404,Tanmay Patel,Corporate,East,Bihar,Patna
+C0405,Isha Banerjee,Consumer,North,Delhi,New Delhi
+C0406,Sagar Menon,Consumer,West,Maharashtra,Mumbai
+C0407,Aditya Kulkarni,Consumer,West,Maharashtra,Pune
+C0408,Ananya Jain,Consumer,North,Delhi,New Delhi
+C0409,Tanvi Joshi,Consumer,North,Punjab,Ludhiana
+C0410,Suman Shah,Consumer,South,Karnataka,Bengaluru
+C0411,Kabir Menon,Consumer,South,Kerala,Kochi
+C0412,Madhav Ghosh,Consumer,West,Maharashtra,Pune
+C0413,Vani Kulkarni,Consumer,East,Bihar,Patna
+C0414,Shreya Rao,Corporate,North,Delhi,New Delhi
+C0415,Dev Menon,Consumer,West,Gujarat,Ahmedabad
+C0416,Kunal Bose,Corporate,North,Delhi,New Delhi
+C0417,Neha Mehta,Home Office,West,Maharashtra,Mumbai
+C0418,Sneha Menon,Consumer,West,Maharashtra,Mumbai
+C0419,Riya Kumar,Corporate,West,Gujarat,Ahmedabad
+C0420,Riya Saha,Consumer,North,Delhi,New Delhi
+C0421,Priya Kulkarni,Consumer,South,Tamil Nadu,Chennai
+C0422,Ayan Gupta,Consumer,South,Tamil Nadu,Chennai
+C0423,Vani Joshi,Consumer,East,Bihar,Patna
+C0424,Amrita Bose,Home Office,East,Odisha,Bhubaneswar
+C0425,Rani Bose,Corporate,West,Maharashtra,Mumbai
+C0426,Dev Banerjee,Consumer,North,Uttar Pradesh,Lucknow
+C0427,Sneha Kulkarni,Consumer,South,Telangana,Hyderabad
+C0428,Akash Chatterjee,Consumer,East,Odisha,Bhubaneswar
+C0429,Nikhil Singh,Corporate,West,Maharashtra,Pune
+C0430,Esha Iyer,Home Office,South,Telangana,Hyderabad
+C0431,Anika Mondal,Home Office,North,Rajasthan,Jaipur
+C0432,Abir Chatterjee,Home Office,East,Jharkhand,Ranchi
+C0433,Uday Patil,Corporate,North,Delhi,New Delhi
+C0434,Yash Menon,Home Office,North,Punjab,Ludhiana
+C0435,Tanvi Nair,Corporate,South,Tamil Nadu,Chennai
+C0436,Ishaan Shah,Corporate,North,Delhi,New Delhi
+C0437,Ananya Patel,Consumer,North,Rajasthan,Jaipur
+C0438,Sanjay Sen,Home Office,West,Maharashtra,Pune
+C0439,Riya Jain,Consumer,South,Tamil Nadu,Chennai
+C0440,Nikhil Mehta,Consumer,East,West Bengal,Kolkata
+C0441,Nandini Khan,Home Office,East,West Bengal,Kolkata
+C0442,Kavya Sharma,Corporate,East,West Bengal,Kolkata
+C0443,Karan Bhat,Corporate,South,Telangana,Hyderabad
+C0444,Nandini Kumar,Corporate,North,Rajasthan,Jaipur
+C0445,Naina Pal,Corporate,West,Maharashtra,Mumbai
+C0446,Neha Bhat,Corporate,East,Odisha,Bhubaneswar
+C0447,Rahul Patil,Consumer,North,Punjab,Ludhiana
+C0448,Abir Bose,Home Office,South,Telangana,Hyderabad
+C0449,Suman Sen,Corporate,East,Bihar,Patna
+C0450,Ishaan Menon,Home Office,West,Gujarat,Surat
+C0451,Nandini Verma,Corporate,North,Delhi,New Delhi
+C0452,Sanjay Das,Corporate,West,Gujarat,Surat
+C0453,Pooja Chatterjee,Consumer,North,Delhi,New Delhi
+C0454,Tanvi Banerjee,Home Office,South,Telangana,Hyderabad
+C0455,Om Dutta,Corporate,West,Gujarat,Ahmedabad
+C0456,Pranav Banerjee,Corporate,North,Punjab,Ludhiana
+C0457,Suman Mehta,Corporate,South,Karnataka,Bengaluru
+C0458,Maya Kapoor,Consumer,South,Karnataka,Bengaluru
+C0459,Om Shah,Consumer,North,Punjab,Ludhiana
+C0460,Zoya Patil,Consumer,South,Karnataka,Bengaluru
+C0461,Sagar Bose,Home Office,North,Uttar Pradesh,Lucknow
+C0462,Nikhil Kumar,Consumer,East,West Bengal,Kolkata
+C0463,Tanmay Joshi,Consumer,South,Karnataka,Bengaluru
+C0464,Diya Shah,Consumer,West,Maharashtra,Mumbai
+C0465,Abir Patel,Corporate,West,Maharashtra,Pune
+C0466,Madhav Nath,Consumer,West,Gujarat,Ahmedabad
+C0467,Arjun Ghosh,Home Office,North,Uttar Pradesh,Lucknow
+C0468,Dev Bhat,Consumer,South,Tamil Nadu,Chennai
+C0469,Aisha Bose,Consumer,South,Karnataka,Bengaluru
+C0470,Sagar Chatterjee,Consumer,West,Maharashtra,Mumbai
+C0471,Yash Chatterjee,Consumer,South,Karnataka,Bengaluru
+C0472,Akash Bose,Consumer,East,West Bengal,Kolkata
+C0473,Naina Singh,Home Office,West,Gujarat,Surat
+C0474,Kavya Shah,Corporate,East,West Bengal,Kolkata
+C0475,Isha Sinha,Corporate,North,Rajasthan,Jaipur
+C0476,Priya Sharma,Consumer,South,Kerala,Kochi
+C0477,Rohan Malhotra,Corporate,South,Telangana,Hyderabad
+C0478,Madhav Patil,Corporate,East,Jharkhand,Ranchi
+C0479,Pranav Patel,Consumer,North,Uttar Pradesh,Lucknow
+C0480,Aisha Joshi,Consumer,South,Kerala,Kochi

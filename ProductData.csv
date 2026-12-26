@@ -1,0 +1,61 @@
+ProductID,ProductName,Category,Subcategory
+P001,Wireless Mouse,Technology,Accessories
+P002,USB-C Hub,Technology,Accessories
+P003,Mechanical Keyboard,Technology,Accessories
+P004,Laptop Stand,Technology,Accessories
+P005,Bluetooth Speaker,Technology,Audio
+P006,Over-ear Headset,Technology,Audio
+P007,Wireless Earbuds,Technology,Audio
+P008,Conference Speaker,Technology,Audio
+P009,22-inch Monitor,Technology,Monitors
+P010,24-inch Monitor,Technology,Monitors
+P011,27-inch Monitor,Technology,Monitors
+P012,Portable Monitor,Technology,Monitors
+P013,Inkjet Printer,Technology,Printers
+P014,Laser Printer,Technology,Printers
+P015,Label Printer,Technology,Printers
+P016,All-in-One Printer,Technology,Printers
+P017,64 GB Pen Drive,Technology,Storage
+P018,Portable SSD,Technology,Storage
+P019,1 TB Hard Drive,Technology,Storage
+P020,Memory Card,Technology,Storage
+P021,Mesh Office Chair,Furniture,Chairs
+P022,Visitor Chair,Furniture,Chairs
+P023,Executive Chair,Furniture,Chairs
+P024,Folding Chair,Furniture,Chairs
+P025,Computer Desk,Furniture,Tables
+P026,Meeting Table,Furniture,Tables
+P027,Study Desk,Furniture,Tables
+P028,Folding Table,Furniture,Tables
+P029,Wall Bookshelf,Furniture,Bookcases
+P030,Oak Bookcase,Furniture,Bookcases
+P031,Ladder Shelf,Furniture,Bookcases
+P032,Corner Shelf,Furniture,Bookcases
+P033,Filing Cabinet,Furniture,Cabinets
+P034,Desk Drawer Unit,Furniture,Cabinets
+P035,Metal Cupboard,Furniture,Cabinets
+P036,Storage Cabinet,Furniture,Cabinets
+P037,LED Desk Lamp,Furniture,Lighting
+P038,Floor Lamp,Furniture,Lighting
+P039,Reading Light,Furniture,Lighting
+P040,Pendant Lamp,Furniture,Lighting
+P041,A4 Paper Ream,Office Supplies,Paper
+P042,Photo Paper Pack,Office Supplies,Paper
+P043,A3 Paper Ream,Office Supplies,Paper
+P044,Colour Paper Pack,Office Supplies,Paper
+P045,Ring Binder,Office Supplies,Binders
+P046,Box File,Office Supplies,Binders
+P047,Document Folder,Office Supplies,Binders
+P048,Binder Clip Set,Office Supplies,Binders
+P049,Gel Pen Set,Office Supplies,Writing
+P050,Marker Set,Office Supplies,Writing
+P051,Pencil Pack,Office Supplies,Writing
+P052,Highlighter Set,Office Supplies,Writing
+P053,Pen Holder,Office Supplies,Organisers
+P054,Letter Tray,Office Supplies,Organisers
+P055,Desk Organiser,Office Supplies,Organisers
+P056,File Rack,Office Supplies,Organisers
+P057,Heavy Duty Stapler,Office Supplies,Stationery
+P058,Hole Punch,Office Supplies,Stationery
+P059,Tape Dispenser,Office Supplies,Stationery
+P060,Desk Calculator,Office Supplies,Stationery

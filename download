@@ -1,0 +1,36 @@
+# Local credentials, private keys, logs and settings
+.env
+.env.*
+!.env.example
+secrets/
+credentials*.json
+*service-account*.json
+*api_key*.txt
+*session_code*.txt
+*.pem
+*.pfx
+*.key
+*.log
+*.crt
+*.cer
+
+# Power BI and Excel working files
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
+**/.pbi/unappliedChanges.json
+~$*
+*.tmp
+*.pbix.bak
+
+# Local development and build output
+__pycache__/
+*.py[cod]
+.venv/
+node_modules/
+dist/
+.tmp/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
