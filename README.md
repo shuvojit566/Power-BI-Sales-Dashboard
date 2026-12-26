@@ -246,4 +246,4 @@ The [verification script](verify.py) checks the CSV files offline using the Pyth
 
 ---
 
-**Project by [Samit Kumar Desmukh](https://github.com/shuvojit566)** · Power BI Desktop · Power Query · DAX · Excel · TypeScript · Python · Google Gemini API
+**Project by [Shuvojit Biswas](https://github.com/shuvojit566)** · Power BI Desktop · Power Query · DAX · Excel · TypeScript · Python · Google Gemini API
