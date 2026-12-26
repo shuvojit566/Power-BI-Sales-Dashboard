@@ -1,8 +1,8 @@
 # Sales Performance Dashboard with Power BI and Gemini
 
-**[Samit Kumar Desmukh](https://github.com/samitdesmukh)** · Retail analytics · January 2023 – November 2026 · India
+**[Shuvojit Biswas](https://github.com/shuvojit566)** · Retail analytics · January 2023 – November 2026 · India
 
-[Power BI report](Sales_Performance_Dashboard_Samit_Desmukh.pbix) · [Explore the dataset](Sales_Performance.xlsx) · [View all screenshots](screenshots) · [Try the assistant](AI_Sales_Assistant.pbiviz)
+[Power BI report](Sales_Performance_Dashboard_Shuvojit_Biswas.pbix) · [Explore the dataset](Sales_Performance.xlsx) · [View all screenshots](screenshots) · [Try the assistant](AI_Sales_Assistant.pbiviz)
 
 **Sales grew by 17.71% in the first eleven months of 2026. Did profitability keep pace?** Gross profit rose by 13.82% over the same period, while gross margin fell from 20.35% to 19.67%. The difference matters for a retailer deciding which products to promote and how much to discount.
 
@@ -246,4 +246,4 @@ The [verification script](verify.py) checks the CSV files offline using the Pyth
 
 ---
 
-**Project by [Samit Kumar Desmukh](https://github.com/samitdesmukh)** · Power BI Desktop · Power Query · DAX · Excel · TypeScript · Python · Google Gemini API
+**Project by [Samit Kumar Desmukh](https://github.com/shuvojit566)** · Power BI Desktop · Power Query · DAX · Excel · TypeScript · Python · Google Gemini API
